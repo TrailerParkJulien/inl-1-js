@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Upptäck kurser och utbildningar hos Westcoast Education.">
+  <title>Westcoast Education – Kurser</title>
+  <link rel="stylesheet" href="stilmallar/stil.css">
+  <script src="skript/data.js" defer></script>
+  <script src="skript/kurser.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">W</span><span>westcoast<span class="brand-light">education</span></span></a>
+    <nav class="main-nav" aria-label="Huvudmeny">
+      <a class="active" href="index.html">Kurser</a>
+      <a href="#about">Om oss</a>
+      <a href="administration.html">Administration</a>
+    </nav>
+    <a class="button button-small button-dark" href="#courses">Hitta utbildning <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> KUNSKAP SOM TAR DIG VIDARE</p>
+        <h1>Ny kunskap.<br><span>Nya möjligheter.</span></h1>
+        <p class="hero-intro">Utveckla din kompetens med utbildningar som gör skillnad. Hitta nästa steg i din karriär tillsammans med oss.</p>
+        <a class="button button-primary" href="#courses">Utforska våra kurser <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="Abstrakt illustration av lärande">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-card art-card-main"><span class="art-label">LEARN / GROW</span><div class="art-shape"></div><strong>Din utveckling<br>börjar här.</strong><span class="art-card-foot">WESTCOAST EDUCATION <b>✳</b></span></div>
+        <div class="floating-tag tag-top">✳ <span>Framtidens kompetens</span></div>
+        <div class="floating-tag tag-bottom"><span class="tag-icon">↗</span><span><b>Väx med rätt kunskap</b><small>En kurs i taget.</small></span></div>
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div><strong>40 år</strong><span>av utbildningserfarenhet</span></div>
+      <div><strong>Praktiskt</strong><span>lärande i fokus</span></div>
+      <div><strong>Flexibelt</strong><span>klassrum eller distans</span></div>
+    </section>
+
+    <section class="section courses-section" id="courses">
+      <div class="section-heading">
+        <div><p class="eyebrow">HITTA DIN NÄSTA KURS</p><h2>Utbildningar som <span>öppnar dörrar.</span></h2></div>
+        <p class="section-description">Oavsett om du vill fördjupa dina kunskaper eller lära dig något helt nytt finns det en utbildning för dig.</p>
+      </div>
+      <div class="course-toolbar">
+        <label class="search-box"><span>⌕</span><input id="course-search" type="search" placeholder="Sök efter kurs eller kursnummer..." aria-label="Sök kurser"></label>
+        <div class="filter-group" aria-label="Filtrera kurser">
+          <button class="filter-button active" data-filter="Alla">Alla kurser</button>
+          <button class="filter-button" data-filter="Klassrum">Klassrum</button>
+          <button class="filter-button" data-filter="Distans">Distans</button>
+        </div>
+      </div>
+      <div class="course-grid" id="course-list" aria-live="polite"></div>
+      <p class="empty-state hidden" id="empty-state">Vi hittade inga kurser som matchar din sökning.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-symbol">✳</div>
+      <div><p class="eyebrow">WESTCOAST EDUCATION</p><h2>Kunskap ska vara<br><span>nära till hands.</span></h2></div>
+      <p>Vi tror på lärande som gör skillnad i vardagen. Därför erbjuder vi utbildningar med fokus på verkliga behov, tydlig vägledning och möjligheten att utvecklas vidare.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand brand-footer" href="index.html"><span class="brand-mark">W</span><span>westcoast<span class="brand-light">education</span></span></a><span>© 2026 Westcoast Education</span><a href="administration.html">Administration ↗</a></footer>
+</body>
+</html>

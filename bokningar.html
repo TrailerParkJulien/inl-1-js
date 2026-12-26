@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boka kurs – Westcoast Education</title>
+  <link rel="stylesheet" href="stilmallar/stil.css"><script src="skript/data.js" defer></script><script src="skript/bokningar.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">W</span><span>westcoast<span class="brand-light">education</span></span></a><nav class="main-nav"><a href="index.html">Kurser</a><a href="index.html#about">Om oss</a><a href="administration.html">Administration</a></nav><a class="button button-small button-dark" href="index.html">← Tillbaka</a></header>
+  <main class="page-main narrow-main"><a class="back-link" href="index.html">← Till kursutbudet</a><div class="form-intro"><p class="eyebrow">SÄKRA DIN PLATS</p><h1>Boka din <span>utbildning.</span></h1><p>Fyll i dina uppgifter så registrerar vi din bokningsförfrågan.</p></div>
+    <div class="booking-layout"><aside class="booking-summary" id="booking-summary"></aside><form class="panel-form" id="booking-form">
+      <h2>Dina uppgifter</h2><p class="muted">Alla fält märkta med * är obligatoriska.</p>
+      <label>För- och efternamn *<input name="name" required autocomplete="name" placeholder="Ditt fullständiga namn"></label>
+      <label>Faktureringsadress *<input name="address" required autocomplete="street-address" placeholder="Gatuadress och nummer"></label>
+      <div class="form-row"><label>Postnummer *<input name="postalCode" required autocomplete="postal-code" placeholder="123 45"></label><label>Ort *<input name="city" required autocomplete="address-level2" placeholder="Din ort"></label></div>
+      <label>E-postadress *<input name="email" type="email" required autocomplete="email" placeholder="namn@exempel.se"></label>
+      <label>Mobilnummer *<input name="phone" type="tel" required autocomplete="tel" placeholder="070-123 45 67"></label>
+      <button class="button button-primary button-full" type="submit">Skicka bokning <span>→</span></button><div id="booking-message" class="message hidden" role="status"></div>
+    </form></div>
+  </main>
+  <footer class="site-footer"><a class="brand brand-footer" href="index.html"><span class="brand-mark">W</span><span>westcoast<span class="brand-light">education</span></span></a><span>© 2026 Westcoast Education</span><a href="administration.html">Administration ↗</a></footer>
+</body>
+</html>

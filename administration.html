@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administration – Westcoast Education</title>
+  <link rel="stylesheet" href="stilmallar/stil.css"><script src="skript/data.js" defer></script><script src="skript/administration.js" defer></script>
+</head>
+<body class="admin-body">
+  <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">W</span><span>westcoast<span class="brand-light">education</span></span></a><nav class="main-nav"><a href="index.html">Publik sida</a><a class="active" href="administration.html">Administration</a></nav><a class="button button-small button-dark" href="index.html">Visa webbplats ↗</a></header>
+  <main class="admin-main">
+    <div class="admin-heading"><div><p class="eyebrow">WESTCOAST / ADMIN</p><h1>Översikt<span>.</span></h1><p class="muted">Hantera utbildningar och se registrerade bokningar.</p></div><span class="admin-date" id="today-date"></span></div>
+    <div class="dashboard-stats"><article><span>Kurser</span><strong id="course-count">0</strong><small>Registrerade utbildningar</small></article><article><span>Bokningar</span><strong id="booking-count">0</strong><small>Totalt antal bokningar</small></article><article><span>Kunder</span><strong id="customer-count">0</strong><small>Unika kunder</small></article></div>
+    <section class="admin-panel"><div class="panel-heading"><div><p class="eyebrow">KURSKATALOG</p><h2>Hantera kurser</h2></div><button class="button button-primary" id="show-course-form">+ Lägg till kurs</button></div>
+      <form class="admin-course-form hidden" id="course-form">
+        <div class="form-row"><label>Kurstitel *<input name="title" required placeholder="Ex. UX-design"></label><label>Kursnummer *<input name="courseNumber" required placeholder="UX101"></label></div>
+        <div class="form-row three-cols"><label>Längd (månader) *<input name="months" type="number" min="1" max="3" step="1" required></label><label>Kostnad (kr) *<input name="price" type="number" min="0" required></label><label>Format *<select name="type"><option>Klassrum</option><option>Distans</option></select></label></div>
+        <div class="form-row"><label>Planerat datum *<input name="date" type="date" required></label><label>Bildtema<select name="theme"><option value="blue">Blå</option><option value="orange">Orange</option><option value="green">Grön</option><option value="purple">Lila</option></select></label></div>
+        <label>Kort beskrivning *<textarea name="description" rows="3" required placeholder="Beskriv vad deltagaren får lära sig..."></textarea></label>
+        <div class="form-actions"><button class="button button-primary" type="submit">Spara kurs</button><button class="button button-quiet" type="button" id="cancel-course-form">Avbryt</button></div>
+      </form>
+      <div class="table-wrap"><table><thead><tr><th>Kurs</th><th>Kursnummer</th><th>Längd</th><th>Pris</th><th>Format</th><th></th></tr></thead><tbody id="admin-course-list"></tbody></table></div>
+    </section>
+    <section class="admin-panel"><div class="panel-heading"><div><p class="eyebrow">DELTAGARE</p><h2>Bokningar per kurs</h2></div><span class="muted" id="booking-total-label"></span></div><div id="admin-bookings"></div></section>
+  </main>
+  <footer class="site-footer"><a class="brand brand-footer" href="index.html"><span class="brand-mark">W</span><span>westcoast<span class="brand-light">education</span></span></a><span>© 2026 Westcoast Education</span><a href="index.html">Till kursutbudet ↗</a></footer>
+</body>
+</html>
